@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demostración de Output en Javascript</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+    <p id="parrafo"></p>
+    <button onclick="mostrarAlert()">Mostrar alert</button>
+    <button onclick="textoActualizado()">Actualizar Texto</button>
+    <script>
+        console.log('se imprimió en la consola del navegador cuando se cargó la página')
+        const mostrarAlert=()=>{
+            alert('Juan Manuel Nuñez')
+        }
+        const textoActualizado=()=>{
+            document.getElementById('parrafo').innerHTML = "¡Texto actualizado con Javascript!"
+        }
+
+    </script>
+</body>
+</html>
